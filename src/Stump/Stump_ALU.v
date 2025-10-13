@@ -31,13 +31,168 @@ module Stump_ALU (input  wire [15:0] operand_A,		// First operand
 /* - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -*/
 /* Declarations of any internal signals and buses used                        */
 
+reg [16:0] temporary;
 
 /* - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -*/
 
 /* - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -*/
 /* Verilog code                                                               */
 
+always @(*) 
+begin
+	result = 16'b0;
+	flags_out = 4'b0;
 
+	case(func)
+		'ADD:
+		begin
+			temporary = {1'b0, operand_A} + {1'b0, operand_B};
+			result = temporary[15:0];
+
+			// N Flag
+			flags_out[3] = result[15];
+
+			// Z Flag
+			if(result == 16'b0)
+				flags_out[2] = 1;
+			else
+				flags_out[2] = 0;
+
+			// V Flag
+			if((operand_A[15] & operand_B[15] & ~result[15]) | (~operand_A[15] & ~operand_B[15] & result[15]))
+				flags_out[1] = 1;
+			else
+				flags_out[1] = 0;
+
+			// C Flag
+			flags_out[0] = temporary[16];
+		end
+
+		'ADC:
+		begin
+			temporary = {1'b0, operand_A} + {1'b0, operand_B} + c_in;
+			result = temporary[15:0];
+
+			// N Flag
+			flags_out[3] = result[15];
+
+			// Z Flag
+			if(result == 16'b0)
+				flags_out[2] = 1;
+			else
+				flags_out[2] = 0;
+
+			// V Flag
+			if((operand_A[15] & operand_B[15] & ~result[15]) | (~operand_A[15] & ~operand_B[15] & result[15]))
+				flags_out[1] = 1;
+			else
+				flags_out[1] = 0;
+
+			// C Flag
+			flags_out[0] = temporary[16];
+		end
+
+		'SUB:
+		begin
+			temporary = {1'b0, operand_A} + {1'b0, ~operand_B} + 1'b1;
+			result = temporary[15:0];
+
+			// N Flag
+			flags_out[3] = result[15];
+
+			// Z Flag
+			if(result == 16'b0)
+				flags_out[2] = 1;
+			else
+				flags_out[2] = 0;
+
+			// V Flag
+			if((operand_A[15] & ~operand_B[15] & ~result[15]) | (~operand_A[15] & operand_B[15] & result[15]))
+				flags_out[1] = 1;
+			else
+				flags_out[1] = 0;
+
+			// C Flag
+			flags_out[0] = temporary[16];
+		end
+
+		'SBC:
+		begin
+			temporary = {1'b0, operand_A} + {1'b0, ~operand_B} + 1'b1 + ~c_in;
+			result = temporary[15:0];
+
+			// N Flag
+			flags_out[3] = result[15];
+
+			// Z Flag
+			if(result == 16'b0)
+				flags_out[2] = 1;
+			else
+				flags_out[2] = 0;
+
+			// V Flag
+			if((operand_A[15] & ~operand_B[15] & ~result[15]) | (~operand_A[15] & operand_B[15] & result[15]))
+				flags_out[1] = 1;
+			else
+				flags_out[1] = 0;
+
+			// C Flag
+			flags_out[0] = temporary[16];
+		end
+
+		'AND:
+		begin
+			result = operand_A & operand_B;
+
+			// N Flag
+			flags_out[3] = result[15];
+
+			// Z Flag
+			if(result == 16'b0)
+				flags_out[2] = 1;
+			else
+				flags_out[2] = 0;
+
+			// V Flag
+			flags_out[1] = 0;
+
+			// C Flag
+			flags_out[0] = csh;
+		end
+
+		'OR:
+		begin
+			result = operand_A | operand_B;
+
+			// N Flag
+			flags_out[3] = result[15];
+
+			// Z Flag
+			if(result == 16'b0)
+				flags_out[2] = 1;
+			else
+				flags_out[2] = 0;
+
+			// V Flag
+			flags_out[1] = 0;
+
+			// C Flag
+			flags_out[0] = csh;
+		end
+
+		'LD, 'ST, 'BR:
+		begin
+			result = 16'bXXXX;
+			flags_out = 4'bXXXX;
+		end
+
+		default:
+		begin
+			result = 16'bX;
+			flags_out = 4'bX;
+		end
+	endcase
+end
 
 /* - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -*/
 
