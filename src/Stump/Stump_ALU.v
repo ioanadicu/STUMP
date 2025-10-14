@@ -44,7 +44,7 @@ begin
 	flags_out = 4'b0;
 
 	case(func)
-		'ADD:
+		`ADD:
 		begin
 			temporary = {1'b0, operand_A} + {1'b0, operand_B};
 			result = temporary[15:0];
@@ -68,7 +68,7 @@ begin
 			flags_out[0] = temporary[16];
 		end
 
-		'ADC:
+		`ADC:
 		begin
 			temporary = {1'b0, operand_A} + {1'b0, operand_B} + c_in;
 			result = temporary[15:0];
@@ -92,7 +92,7 @@ begin
 			flags_out[0] = temporary[16];
 		end
 
-		'SUB:
+		`SUB:
 		begin
 			temporary = {1'b0, operand_A} + {1'b0, ~operand_B} + 1'b1;
 			result = temporary[15:0];
@@ -113,10 +113,10 @@ begin
 				flags_out[1] = 0;
 
 			// C Flag
-			flags_out[0] = temporary[16];
+			flags_out[0] = ~temporary[16];
 		end
 
-		'SBC:
+		`SBC:
 		begin
 			temporary = {1'b0, operand_A} + {1'b0, ~operand_B} + 1'b1 + ~c_in;
 			result = temporary[15:0];
@@ -137,10 +137,10 @@ begin
 				flags_out[1] = 0;
 
 			// C Flag
-			flags_out[0] = temporary[16];
+			flags_out[0] = ~temporary[16];
 		end
 
-		'AND:
+		`AND:
 		begin
 			result = operand_A & operand_B;
 
@@ -160,7 +160,7 @@ begin
 			flags_out[0] = csh;
 		end
 
-		'OR:
+		`OR:
 		begin
 			result = operand_A | operand_B;
 
@@ -180,16 +180,22 @@ begin
 			flags_out[0] = csh;
 		end
 
-		'LD, 'ST, 'BR:
+		`LDST:
 		begin
-			result = 16'bXXXX;
-			flags_out = 4'bXXXX;
+			result = 16'bxxxx_xxxx_xxxx_xxxx;
+			flags_out = 4'bxxxx;
+		end
+
+		`BCC:
+		begin
+			result = 16'bxxxx_xxxx_xxxx_xxxx;
+			flags_out = 4'bxxxx;
 		end
 
 		default:
 		begin
-			result = 16'bX;
-			flags_out = 4'bX;
+			result = 16'bxxxx_xxxx_xxxx_xxxx;
+			flags_out = 4'bxxxx;
 		end
 	endcase
 end
