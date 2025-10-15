@@ -118,7 +118,8 @@ begin
 
 		`SBC:
 		begin
-			temporary = {1'b0, operand_A} + {1'b0, ~operand_B} + 1'b1 + ~c_in;
+			temporary = {1'b0, operand_A} + {1'b0, ~operand_B} + {16'b0, ~c_in};
+
 			result = temporary[15:0];
 
 			// N Flag

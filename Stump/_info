@@ -3,6 +3,16 @@ K4
 z2
 Z0 !s12c _opt2
 Z1 !s99 nomlopt
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
 Z2 !s12c _opt
 R1
 R0
@@ -47,11 +57,11 @@ n@_opt1
 R10
 R3
 T_opt2
-!s110 1760443359
-V^U_Sz6h;;Mf2@eNYHA4H01
+!s110 1760525356
+V=MF053UACZ^34`ioY;aW]3
 R4
 04 4 4 GLIB glbl fast 0
-=1-000ae431a4f1-68ee3bdf-3db67-16852f
+=1-000ae431a4f1-68ef7c2b-5538a-2c4092
 R1
 R5
 R6
@@ -88,54 +98,54 @@ Z18 tShow_source 1 DisableOpt 1 CoverOpt 1 CvgOpt 0
 n@stump
 vStump_ALU
 2/home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v
-!s110 1760443348
+!s110 1760525347
 !i10b 1
-!s100 BG_gLNkUAhYRz7X]XGe4=0
-I2;lhb_[gkEZU<hb;`3<b_0
+!s100 X8S_jcGXkma47NW@AfOmd0
+IQA0SlmIenO[k87Djz0MXo1
 R3
-w1760443329
+w1760525335
 8/home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v
 F/home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v
-!i122 17
-L0 22 186
+!i122 24
+L0 22 187
 R13
 R14
 r1
 !s85 0
 31
-!s108 1760443348.000000
+!s108 1760525347.000000
 !s107 /home/y26054md/Questa/COMP22111/src/Stump/Stump_definitions.v|/home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v|
 !s90 -reportprogress|300|-O0|-lint|-cover|bcsxf|/home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v|
-!s101 -O0 -O0
+Z19 !s101 -O0 -O0
 !i113 0
 R16
-o-O0 -O0 -lint -cover bcsxf
+Z20 o-O0 -O0 -lint -cover bcsxf
 R18
 n@stump_@a@l@u
 vStump_ALU_Testbench
-2./src/Stump/Stump_ALU_Testbench.v
-Z19 !s110 1760357633
+2/home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU_Testbench.v
+!s110 1760523631
 !i10b 1
 !s100 PNz`S`aej@G?UIaAKiBNk3
-I>Ge^c0`Z3]j:h9U=Oe7No2
+Ia@1EY7Koi=h256?^>JS:D2
 R3
 R12
-8./src/Stump/Stump_ALU_Testbench.v
-F./src/Stump/Stump_ALU_Testbench.v
-!i122 7
+8/home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU_Testbench.v
+F/home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU_Testbench.v
+!i122 19
 L0 12 119
 R13
 R14
 r1
 !s85 0
 31
-Z20 !s108 1760357633.000000
-!s107 ./src/Stump/Stump_definitions.v|./src/Stump/Stump_ALU_Testbench.v|
-!s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Stump/Stump_ALU_Testbench.v|
-!s101 -O0
+!s108 1760523631.000000
+!s107 /home/y26054md/Questa/COMP22111/src/Stump/Stump_definitions.v|/home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU_Testbench.v|
+!s90 -reportprogress|300|-O0|-lint|-cover|bcsxf|/home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU_Testbench.v|
+R19
 !i113 0
 R16
-R17
+R20
 R18
 n@stump_@a@l@u_@testbench
 vStump_Board
@@ -285,7 +295,7 @@ R14
 r1
 !s85 0
 31
-R20
+Z25 !s108 1760357633.000000
 !s107 ./src/Stump/Stump_Memory.v|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Stump/Stump_Memory.v|
 !s101 -O0
@@ -296,7 +306,7 @@ R18
 n@stump_@memory
 vStump_mux16bit
 2./src/Stump/Stump_mux16bit.v
-R19
+Z26 !s110 1760357633
 !i10b 1
 !s100 a^4GkVSb]C;0lfE>zXcKR0
 I1;nY;E5jNCLbOEO0VT:cU3
@@ -311,7 +321,7 @@ R14
 r1
 !s85 0
 31
-R20
+R25
 !s107 ./src/Stump/Stump_mux16bit.v|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Stump/Stump_mux16bit.v|
 !s101 -O0
@@ -322,7 +332,7 @@ R18
 n@stump_mux16bit
 vStump_reg16bit
 2./src/Stump/Stump_reg16bit.v
-Z25 !s110 1760357635
+Z27 !s110 1760357635
 !i10b 1
 !s100 N10RT32^;^5MP;6kzFEA@1
 I5RUga9BBHP1Uc0RRHMGFW3
@@ -331,7 +341,7 @@ R12
 8./src/Stump/Stump_reg16bit.v
 F./src/Stump/Stump_reg16bit.v
 !i122 15
-Z26 L0 6 13
+Z28 L0 6 13
 R13
 R14
 r1
@@ -348,7 +358,7 @@ R18
 n@stump_reg16bit
 vStump_reg4bit
 2./src/Stump/Stump_reg4bit.v
-R19
+R26
 !i10b 1
 !s100 g1@5BO_E3R]@]R1HI<jnS0
 ICL:3iI_CiT:4lFYZGGcUL0
@@ -357,13 +367,13 @@ R12
 8./src/Stump/Stump_reg4bit.v
 F./src/Stump/Stump_reg4bit.v
 !i122 10
-R26
+R28
 R13
 R14
 r1
 !s85 0
 31
-R20
+R25
 !s107 ./src/Stump/Stump_reg4bit.v|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Stump/Stump_reg4bit.v|
 !s101 -O0
@@ -400,7 +410,7 @@ R18
 n@stump_registers
 vStump_shifter
 2./src/Stump/Stump_shifter.v
-R19
+R26
 !i10b 1
 !s100 LD5]0SKX4>MF4O[F7GgzV3
 IKJ[dR:HDOUzPDkVkB3a2^3
@@ -415,7 +425,7 @@ R14
 r1
 !s85 0
 31
-R20
+R25
 !s107 ./src/Stump/Stump_shifter.v|
 !s90 -reportprogress|300|-lint|-cover|bcsxf|./src/Stump/Stump_shifter.v|
 !s101 -O0
@@ -426,7 +436,7 @@ R18
 n@stump_shifter
 vStump_sign_extender
 2./src/Stump/Stump_sign_extender.v
-R25
+R27
 !i10b 1
 !s100 OBW:OI7g7k=W4_7FN5FkX3
 Ii<NH^T14m>2<`QYLebGn[3
@@ -452,7 +462,7 @@ R18
 n@stump_sign_extender
 vStump_Testbench
 2./src/Stump/Stump_Testbench.v
-R19
+R26
 !i10b 1
 !s100 8A6:OLEMV3m8iST@okkfh2
 IB1A`OihgHj9<E17J^]lfP1

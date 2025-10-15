@@ -18,143 +18,42 @@
 # 8.6.5
 # .main_pane
 # Info: Startup continues, no compilation required.
-vsim -voptargs=+acc Stump.Stump_ALU
-# vsim -voptargs="+acc" Stump.Stump_ALU 
-# Start time: 12:02:33 on Oct 14,2025
-# ** Note: (vsim-3812) Design is being optimized...
-# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
-# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
-# Use vdir -l command to find such design units.
-# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
-# Loading work.Stump_ALU(fast)
-add wave -position insertpoint  \
-sim:/Stump_ALU/result
-add wave -position insertpoint  \
-sim:/Stump_ALU/operand_A
-add wave -position insertpoint  \
-sim:/Stump_ALU/operand_B
-add wave -position insertpoint  \
-sim:/Stump_ALU/func
-add wave -position insertpoint  \
-sim:/Stump_ALU/flags_out
-add wave -position insertpoint  \
-sim:/Stump_ALU/csh
-add wave -position insertpoint  \
-sim:/Stump_ALU/c_in
 vlog -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:05:38 on Oct 14,2025
+# Start time: 11:14:31 on Oct 15,2025
 # vlog -reportprogress 300 -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v 
 # -- Compiling module Stump_ALU
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(47): 		'ADD:
-# ** Error: (vlog-13053) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(47): near "'A": Illegal base specifier in numeric constant.
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(71): 		'ADC:
-# ** Error: (vlog-13053) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(71): near "'A": Illegal base specifier in numeric constant.
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(95): 		'SUB:
-# ** Error: (vlog-13053) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(95): near "'SU": Illegal base specifier in numeric constant.
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(118): 
-# ** Error: (vlog-13051) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(119): Illegal digit for specified base in numeric constant.
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(143): 		'AND:
-# ** Error: (vlog-13053) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(143): near "'A": Illegal base specifier in numeric constant.
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(142): 
-# ** Error: (vlog-13057) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(143): Expecting numeric digits.
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(143): 		'AND:
-# ** Error: (vlog-13069) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(143): near "ND": syntax error, unexpected IDENTIFIER, expecting ':'.
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(163): 		'OR:
-# ** Error: (vlog-13069) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(163): near "'O": syntax error, unexpected BASE.
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(162): 
-# ** Error: (vlog-13057) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(163): Expecting numeric digits.
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(168): 			flags_out[3] = result[15];
-# ** Error: (vlog-13442) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(168): near "=": Syntax error. Unexpected range following an IDENTIFIER.
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(172): 				flags_out[2] = 1;
-# ** Error: (vlog-13442) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(172): near "=": Syntax error. Unexpected range following an IDENTIFIER.
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(174): 				flags_out[2] = 0;
-# ** Error: (vlog-13442) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(174): near "=": Syntax error. Unexpected range following an IDENTIFIER.
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(177): 			flags_out[1] = 0;
-# ** Error: (vlog-13442) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(177): near "=": Syntax error. Unexpected range following an IDENTIFIER.
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(180): 			flags_out[0] = csh;
-# ** Error: (vlog-13442) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(180): near "=": Syntax error. Unexpected range following an IDENTIFIER.
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(183): 		'LD, 'ST, 'BR:
-# ** Error: (vlog-13053) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(183): near "'L": Illegal base specifier in numeric constant.
-# ** Error: (vlog-13053) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(183): near "'ST": Illegal base specifier in numeric constant.
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(182): 
-# ** Error: (vlog-13057) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(183): Expecting numeric digits.
-# ** Error: (vlog-13057) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(183): Expecting numeric digits.
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(186): 			flags_out = 4'bXXXX;
-# ** Error: /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(186): (vlog-13205) Syntax error found in the scope following 'flags_out'. Is there a missing '::'?
-# End time: 12:05:38 on Oct 14,2025, Elapsed time: 0:00:00
-# Errors: 19, Warnings: 0
-# /cadtools5/questasim/QUESTA-CORE-PRIME_2023.4/questasim/linux_x86_64/vlog failed.
-run -over
-vlog -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:11:15 on Oct 14,2025
-# vlog -reportprogress 300 -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v 
-# -- Compiling module Stump_ALU
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(183): 		`LD, `ST, `BR:
-# ** Error: /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(183): (vlog-2163) Macro `LD is undefined.
-# ** Error: (vlog-13069) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(183): near ",": syntax error, unexpected ','.
-# ** Error: /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(183): (vlog-2163) Macro `ST is undefined.
-# ** Error: /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(183): (vlog-2163) Macro `BR is undefined.
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(189): 		default:
-# ** Error: (vlog-13069) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(189): near ":": syntax error, unexpected ':', expecting IDENTIFIER or disable or clock or "SystemVerilog keyword 'clocking'".
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(192): 			flags_out = 4'bxxxx;
-# ** Error: /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(192): (vlog-13205) Syntax error found in the scope following 'flags_out'. Is there a missing '::'?
-# End time: 12:11:15 on Oct 14,2025, Elapsed time: 0:00:00
-# Errors: 6, Warnings: 0
-# /cadtools5/questasim/QUESTA-CORE-PRIME_2023.4/questasim/linux_x86_64/vlog failed.
-vlog -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:14:56 on Oct 14,2025
-# vlog -reportprogress 300 -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v 
-# -- Compiling module Stump_ALU
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(183): 		`LD:
-# ** Error: /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(183): (vlog-2163) Macro `LD is undefined.
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(184): 		begin
-# ** Error: (vlog-13069) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(184): near "begin": syntax error, unexpected begin, expecting IDENTIFIER or TYPE_IDENTIFIER or NETTYPE_IDENTIFIER.
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(189): 		`ST:
-# ** Error: /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(189): (vlog-2163) Macro `ST is undefined.
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(190): 		begin
-# ** Error: (vlog-13069) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(190): near "begin": syntax error, unexpected begin, expecting IDENTIFIER or TYPE_IDENTIFIER or NETTYPE_IDENTIFIER.
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(195): 		`BR:
-# ** Error: /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(195): (vlog-2163) Macro `BR is undefined.
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(196): 		begin
-# ** Error: (vlog-13069) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(196): near "begin": syntax error, unexpected begin, expecting IDENTIFIER or TYPE_IDENTIFIER or NETTYPE_IDENTIFIER.
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(203): 			result = 16'bx;16'bxxxx_xxxx_xxxx_xxxx;
-# ** Error: (vlog-13069) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(203): near "16": syntax error, unexpected INTEGER NUMBER.
-# End time: 12:14:57 on Oct 14,2025, Elapsed time: 0:00:01
-# Errors: 7, Warnings: 0
-# /cadtools5/questasim/QUESTA-CORE-PRIME_2023.4/questasim/linux_x86_64/vlog failed.
-vlog -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:18:24 on Oct 14,2025
-# vlog -reportprogress 300 -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v 
-# -- Compiling module Stump_ALU
-###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(197): 			result = 16'bx;16'bxxxx_xxxx_xxxx_xxxx;
-# ** Error: (vlog-13069) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(197): near "16": syntax error, unexpected INTEGER NUMBER.
-# End time: 12:18:24 on Oct 14,2025, Elapsed time: 0:00:00
+###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(121): 			temporary = {1'b0, operand_A} + {1'b0, ~operand_B} + 1'b1 + {~c_in, 1'b15};
+# ** Error: (vlog-13051) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(121): near "1": Illegal digit for specified base in numeric constant.
+# End time: 11:14:31 on Oct 15,2025, Elapsed time: 0:00:00
 # Errors: 1, Warnings: 0
 # /cadtools5/questasim/QUESTA-CORE-PRIME_2023.4/questasim/linux_x86_64/vlog failed.
-vlog -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v
+vlog -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU_Testbench.v
 # ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
 # QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 12:19:03 on Oct 14,2025
-# vlog -reportprogress 300 -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v 
-# -- Compiling module Stump_ALU
+# Start time: 11:20:01 on Oct 15,2025
+# vlog -reportprogress 300 -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU_Testbench.v 
+# -- Compiling module Stump_ALU_Testbench
 # 
 # Top level modules:
-# 	Stump_ALU
-# End time: 12:19:04 on Oct 14,2025, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0
-# End time: 12:35:52 on Oct 14,2025, Elapsed time: 0:33:19
-# Errors: 0, Warnings: 2
+# 	Stump_ALU_Testbench
+# End time: 11:20:02 on Oct 15,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0, Suppressed Warnings: 1
+vlog -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU_Testbench.v
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 11:20:31 on Oct 15,2025
+# vlog -reportprogress 300 -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU_Testbench.v 
+# -- Compiling module Stump_ALU_Testbench
+# 
+# Top level modules:
+# 	Stump_ALU_Testbench
+# End time: 11:20:31 on Oct 15,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0, Suppressed Warnings: 1
 # vsim -voptargs=""+acc"" Stump.Stump_ALU_Testbench GLIB.glbl 
-# Start time: 12:35:52 on Oct 14,2025
-# ** Note: (vsim-3812) Design is being optimized...
+# Start time: 11:20:46 on Oct 15,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
 # ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
 # ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
 # Use vdir -l command to find such design units.
@@ -162,123 +61,21 @@ vlog -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.
 # Loading work.Stump_ALU_Testbench(fast)
 # Loading work.Stump_ALU(fast)
 # Loading GLIB.glbl(fast)
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/tst
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/result
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/operand_B
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/operand_A
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/k
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/func
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/flags_out
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/file_handle
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/csh
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/c_in
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/B_in
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/A_in
-vsim -voptargs=\"+acc\" Stump.Stump_ALU_Testbench
-# End time: 12:36:44 on Oct 14,2025, Elapsed time: 0:00:52
-# Errors: 0, Warnings: 2, Suppressed Warnings: 2
-# vsim -voptargs=""+acc"" Stump.Stump_ALU_Testbench 
-# Start time: 12:36:44 on Oct 14,2025
-# ** Note: (vsim-3812) Design is being optimized...
-# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
-# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
-# Use vdir -l command to find such design units.
-# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
-# Loading work.Stump_ALU_Testbench(fast)
-# Loading work.Stump_ALU(fast)
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/tst
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/result
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/operand_B
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/operand_A
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/k
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/func
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/flags_out
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/file_handle
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/csh
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/c_in
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/B_in
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/A_in
-# Load canceled
-# End time: 12:39:20 on Oct 14,2025, Elapsed time: 0:02:36
+vlog -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 11:21:09 on Oct 15,2025
+# vlog -reportprogress 300 -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v 
+# -- Compiling module Stump_ALU
+# 
+# Top level modules:
+# 	Stump_ALU
+# End time: 11:21:09 on Oct 15,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 11:21:12 on Oct 15,2025, Elapsed time: 0:00:26
 # Errors: 0, Warnings: 2, Suppressed Warnings: 1
 # vsim -voptargs=""+acc"" Stump.Stump_ALU_Testbench GLIB.glbl 
-# Start time: 12:39:20 on Oct 14,2025
-# ** Note: (vsim-8009) Loading existing optimized design _opt2
-# Loading work.Stump_ALU_Testbench(fast)
-# Loading work.Stump_ALU(fast)
-# Loading GLIB.glbl(fast)
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/tst
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/result
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/operand_B
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/operand_A
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/k
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/func
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/flags_out
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/file_handle
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/csh
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/c_in
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/B_in
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/A_in
-run -all
-# ** Note: $stop    : ./src/Stump/Stump_ALU_Testbench.v(95)
-#    Time: 10900 ns  Iteration: 0  Instance: /Stump_ALU_Testbench
-# Break in Module Stump_ALU_Testbench at ./src/Stump/Stump_ALU_Testbench.v line 95
-run -all
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/tst
-add wave -position insertpoint  \
-sim:/Stump_ALU_Testbench/result
-vlog -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v
-# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
-# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
-# Start time: 13:02:28 on Oct 14,2025
-# vlog -reportprogress 300 -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v 
-# -- Compiling module Stump_ALU
-# 
-# Top level modules:
-# 	Stump_ALU
-# End time: 13:02:28 on Oct 14,2025, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# End time: 13:02:38 on Oct 14,2025, Elapsed time: 0:23:18
-# Errors: 0, Warnings: 0
-# vsim -voptargs=""+acc"" Stump.Stump_ALU_Testbench GLIB.glbl 
-# Start time: 13:02:39 on Oct 14,2025
+# Start time: 11:21:12 on Oct 15,2025
 # ** Note: (vsim-3813) Design is being optimized due to module recompilation...
 # ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
 # ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
@@ -312,6 +109,181 @@ sim:/Stump_ALU_Testbench/B_in
 add wave -position insertpoint  \
 sim:/Stump_ALU_Testbench/A_in
 run -all
-# ** Note: $stop    : ./src/Stump/Stump_ALU_Testbench.v(95)
+# ** Note: $stop    : /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU_Testbench.v(95)
 #    Time: 10900 ns  Iteration: 0  Instance: /Stump_ALU_Testbench
-# Break in Module Stump_ALU_Testbench at ./src/Stump/Stump_ALU_Testbench.v line 95
+# Break in Module Stump_ALU_Testbench at /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU_Testbench.v line 95
+vlog -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 11:30:26 on Oct 15,2025
+# vlog -reportprogress 300 -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v 
+# -- Compiling module Stump_ALU
+###### /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(124): 				temporary = {1'b0, operand_A} + {1'b0, ~operand_B} + 1'b1; + 16'b0;
+# ** Error: (vlog-13069) /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v(124): near "+": syntax error, unexpected '+'.
+# End time: 11:30:26 on Oct 15,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+# /cadtools5/questasim/QUESTA-CORE-PRIME_2023.4/questasim/linux_x86_64/vlog failed.
+vlog -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 11:30:54 on Oct 15,2025
+# vlog -reportprogress 300 -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v 
+# -- Compiling module Stump_ALU
+# 
+# Top level modules:
+# 	Stump_ALU
+# End time: 11:30:54 on Oct 15,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 11:31:01 on Oct 15,2025, Elapsed time: 0:09:49
+# Errors: 0, Warnings: 2
+# vsim -voptargs=""+acc"" Stump.Stump_ALU_Testbench GLIB.glbl 
+# Start time: 11:31:01 on Oct 15,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
+# Use vdir -l command to find such design units.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
+# Loading work.Stump_ALU_Testbench(fast)
+# Loading work.Stump_ALU(fast)
+# Loading GLIB.glbl(fast)
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/tst
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/result
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/operand_B
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/operand_A
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/k
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/func
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/flags_out
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/file_handle
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/csh
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/c_in
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/B_in
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/A_in
+run -all
+# ** Note: $stop    : /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU_Testbench.v(95)
+#    Time: 10900 ns  Iteration: 0  Instance: /Stump_ALU_Testbench
+# Break in Module Stump_ALU_Testbench at /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU_Testbench.v line 95
+vlog -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 11:41:04 on Oct 15,2025
+# vlog -reportprogress 300 -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v 
+# -- Compiling module Stump_ALU
+# 
+# Top level modules:
+# 	Stump_ALU
+# End time: 11:41:04 on Oct 15,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 11:41:12 on Oct 15,2025
+# vlog -reportprogress 300 -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v 
+# -- Compiling module Stump_ALU
+# 
+# Top level modules:
+# 	Stump_ALU
+# End time: 11:41:12 on Oct 15,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 11:41:19 on Oct 15,2025, Elapsed time: 0:10:18
+# Errors: 0, Warnings: 2
+# vsim -voptargs=""+acc"" Stump.Stump_ALU_Testbench GLIB.glbl 
+# Start time: 11:41:19 on Oct 15,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
+# Use vdir -l command to find such design units.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
+# Loading work.Stump_ALU_Testbench(fast)
+# Loading work.Stump_ALU(fast)
+# Loading GLIB.glbl(fast)
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/tst
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/result
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/operand_B
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/operand_A
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/k
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/func
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/flags_out
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/file_handle
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/csh
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/c_in
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/B_in
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/A_in
+run -all
+# ** Note: $stop    : /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU_Testbench.v(95)
+#    Time: 10900 ns  Iteration: 0  Instance: /Stump_ALU_Testbench
+# Break in Module Stump_ALU_Testbench at /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU_Testbench.v line 95
+vlog -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v
+# ** Note: Multiple occurrences of ini variable Show_source are found, only first occurence will be considered.
+# QuestaSim-64 vlog 2023.4 Compiler 2023.10 Oct  9 2023
+# Start time: 11:49:07 on Oct 15,2025
+# vlog -reportprogress 300 -O0 -lint -cover bcsxf /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v 
+# -- Compiling module Stump_ALU
+# 
+# Top level modules:
+# 	Stump_ALU
+# End time: 11:49:07 on Oct 15,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 11:49:15 on Oct 15,2025, Elapsed time: 0:07:56
+# Errors: 0, Warnings: 2
+# vsim -voptargs=""+acc"" Stump.Stump_ALU_Testbench GLIB.glbl 
+# Start time: 11:49:15 on Oct 15,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
+# Use vdir -l command to find such design units.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
+# Loading work.Stump_ALU_Testbench(fast)
+# Loading work.Stump_ALU(fast)
+# Loading GLIB.glbl(fast)
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/tst
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/result
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/operand_B
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/operand_A
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/k
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/func
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/flags_out
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/file_handle
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/csh
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/c_in
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/B_in
+add wave -position insertpoint  \
+sim:/Stump_ALU_Testbench/A_in
+run -all
+# ** Note: $stop    : /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU_Testbench.v(95)
+#    Time: 10900 ns  Iteration: 0  Instance: /Stump_ALU_Testbench
+# Break in Module Stump_ALU_Testbench at /home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU_Testbench.v line 95
