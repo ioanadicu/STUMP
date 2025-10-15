@@ -53,16 +53,10 @@ begin
 			flags_out[3] = result[15];
 
 			// Z Flag
-			if(result == 16'b0)
-				flags_out[2] = 1;
-			else
-				flags_out[2] = 0;
+			flags_out[2] = ~|result;
 
 			// V Flag
-			if((operand_A[15] & operand_B[15] & ~result[15]) | (~operand_A[15] & ~operand_B[15] & result[15]))
-				flags_out[1] = 1;
-			else
-				flags_out[1] = 0;
+			flags_out[1] = (operand_A[15] & operand_B[15] & ~result[15]) | (~operand_A[15] & ~operand_B[15] & result[15]);
 
 			// C Flag
 			flags_out[0] = temporary[16];
@@ -77,16 +71,10 @@ begin
 			flags_out[3] = result[15];
 
 			// Z Flag
-			if(result == 16'b0)
-				flags_out[2] = 1;
-			else
-				flags_out[2] = 0;
+			flags_out[2] = ~|result;
 
 			// V Flag
-			if((operand_A[15] & operand_B[15] & ~result[15]) | (~operand_A[15] & ~operand_B[15] & result[15]))
-				flags_out[1] = 1;
-			else
-				flags_out[1] = 0;
+			flags_out[1] = (operand_A[15] & operand_B[15] & ~result[15]) | (~operand_A[15] & ~operand_B[15] & result[15]);
 
 			// C Flag
 			flags_out[0] = temporary[16];
@@ -101,16 +89,10 @@ begin
 			flags_out[3] = result[15];
 
 			// Z Flag
-			if(result == 16'b0)
-				flags_out[2] = 1;
-			else
-				flags_out[2] = 0;
+			flags_out[2] = ~|result;
 
 			// V Flag
-			if((operand_A[15] & ~operand_B[15] & ~result[15]) | (~operand_A[15] & operand_B[15] & result[15]))
-				flags_out[1] = 1;
-			else
-				flags_out[1] = 0;
+			flags_out[1] = (operand_A[15] & ~operand_B[15] & ~result[15]) | (~operand_A[15] & operand_B[15] & result[15]);
 
 			// C Flag
 			flags_out[0] = ~temporary[16];
@@ -126,16 +108,10 @@ begin
 			flags_out[3] = result[15];
 
 			// Z Flag
-			if(result == 16'b0)
-				flags_out[2] = 1;
-			else
-				flags_out[2] = 0;
+			flags_out[2] = ~|result;
 
 			// V Flag
-			if((operand_A[15] & ~operand_B[15] & ~result[15]) | (~operand_A[15] & operand_B[15] & result[15]))
-				flags_out[1] = 1;
-			else
-				flags_out[1] = 0;
+			flags_out[1] = (operand_A[15] & ~operand_B[15] & ~result[15]) | (~operand_A[15] & operand_B[15] & result[15]);
 
 			// C Flag
 			flags_out[0] = ~temporary[16];
@@ -149,10 +125,7 @@ begin
 			flags_out[3] = result[15];
 
 			// Z Flag
-			if(result == 16'b0)
-				flags_out[2] = 1;
-			else
-				flags_out[2] = 0;
+			flags_out[2] = ~|result;
 
 			// V Flag
 			flags_out[1] = 0;
@@ -169,10 +142,7 @@ begin
 			flags_out[3] = result[15];
 
 			// Z Flag
-			if(result == 16'b0)
-				flags_out[2] = 1;
-			else
-				flags_out[2] = 0;
+			flags_out[2] = ~|result;
 
 			// V Flag
 			flags_out[1] = 0;

@@ -13,6 +13,8 @@ R0
 R1
 R0
 R1
+R0
+R1
 Z2 !s12c _opt
 R1
 R0
@@ -57,11 +59,11 @@ n@_opt1
 R10
 R3
 T_opt2
-!s110 1760525356
-V=MF053UACZ^34`ioY;aW]3
+!s110 1760527459
+V3J]Pc@noCf<ozaF9E<kfl1
 R4
 04 4 4 GLIB glbl fast 0
-=1-000ae431a4f1-68ef7c2b-5538a-2c4092
+=1-000ae431a4f1-68ef8461-5207e-2d0364
 R1
 R5
 R6
@@ -98,22 +100,22 @@ Z18 tShow_source 1 DisableOpt 1 CoverOpt 1 CvgOpt 0
 n@stump
 vStump_ALU
 2/home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v
-!s110 1760525347
+!s110 1760527452
 !i10b 1
-!s100 X8S_jcGXkma47NW@AfOmd0
-IQA0SlmIenO[k87Djz0MXo1
+!s100 mD2i<_lZ1HcNSO6]nd:9Q0
+Ia4c7mJ2Q0D6WiZTB5>D@B3
 R3
-w1760525335
+w1760527441
 8/home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v
 F/home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v
-!i122 24
-L0 22 187
+!i122 25
+L0 22 157
 R13
 R14
 r1
 !s85 0
 31
-!s108 1760525347.000000
+!s108 1760527452.000000
 !s107 /home/y26054md/Questa/COMP22111/src/Stump/Stump_definitions.v|/home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v|
 !s90 -reportprogress|300|-O0|-lint|-cover|bcsxf|/home/y26054md/Questa/COMP22111/src/Stump/Stump_ALU.v|
 Z19 !s101 -O0 -O0
